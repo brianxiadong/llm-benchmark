@@ -1,0 +1,18 @@
+metric,value,unit
+API 地址,http://172.36.237.245:30000/v1/chat/completions,
+模型名称,/data/modelscope/hub/models/Qwen/Qwen3-32B-FP8,
+API 类型,openai,
+总请求数,20,个
+成功请求数,20,个
+失败请求数,0,个
+总耗时,179.3684,秒
+平均响应时间,8.9680,秒
+最小响应时间,6.6215,秒
+最大响应时间,15.2623,秒
+中位数响应时间,8.2421,秒
+响应时间标准差,2.3527,秒
+TPS (每秒事务数),0.1115,transactions/sec
+Tokens/秒,40.17,tokens/sec
+总 Prompt Tokens,260,tokens
+总 Completion Tokens,6945,tokens
+总 Tokens,7205,tokens
