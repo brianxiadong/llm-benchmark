@@ -1,0 +1,9 @@
+﻿模型大小,配置,模型名称,总请求数,成功请求数,平均响应时间,TPS (每秒事务数),Tokens/秒,总 Tokens
+14B,2卡4090vllm无量化,/data/modelscope/hub/models/Qwen/Qwen/Qwen3-14B,20,20,6.82,0.1466,55.85,7620
+30B,4卡4090vllm,/data/modelscope/hub/models/Qwen/Qwen/Qwen3-30B-A3B-Instruct-2507,20,20,0.78,1.2777,108.86,1704
+32B,2卡4090AWQ量化vllm,/data/modelscope/hub/models/Qwen/Qwen3-32B-AWQ,20,20,5.92,0.1689,71.03,8409
+32B,4卡4090AWQ量化vllm,/data/modelscope/hub/models/Qwen/Qwen3-32B-AWQ,20,20,4.23,0.2362,91.26,7726
+32B,4卡4090fp8量化sglang,N/A,20,20,10.00,0.0000,34.00,7383
+32B,4卡4090fp8量化vllm,/data/modelscope/hub/models/Qwen/Qwen3-32B-FP8,20,20,8.97,0.1115,40.17,7205
+32B,4卡4090ollama无量化,N/A,20,20,10.00,0.0000,35.00,7628
+32B,4卡4090vllm无量化,/data/modelscope/hub/models/Qwen/Qwen3-32B,20,20,8.07,0.1240,45.19,7290
